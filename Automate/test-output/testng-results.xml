@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-30T09:39:40 IST" name="Default suite" finished-at="2025-07-30T09:39:40 IST" duration-ms="62">
+    <groups>
+    </groups>
+    <test started-at="2025-07-30T09:39:40 IST" name="Default test" finished-at="2025-07-30T09:39:40 IST" duration-ms="62">
+      <class name="sel.DependsOnTest">
+        <test-method signature="openBrowser()[pri:0, instance:sel.DependsOnTest@62379589]" started-at="2025-07-30T09:39:40 IST" name="openBrowser" finished-at="2025-07-30T09:39:40 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="signIn()[pri:0, instance:sel.DependsOnTest@62379589]" started-at="2025-07-30T09:39:40 IST" name="signIn" finished-at="2025-07-30T09:39:40 IST" depends-on-methods="sel.DependsOnTest.openBrowser" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signIn -->
+        <test-method signature="logout()[pri:0, instance:sel.DependsOnTest@62379589]" started-at="2025-07-30T09:39:40 IST" name="logout" finished-at="2025-07-30T09:39:40 IST" depends-on-methods="sel.DependsOnTest.signIn" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- sel.DependsOnTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
